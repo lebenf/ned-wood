@@ -1,0 +1,8 @@
+node_modules/
+voce/.venv/
+voce/modello/
+__pycache__/
+
+# i progetti (registrazioni, dati, video) restano fuori dal repository, tranne il modello vuoto
+/progetti/*
+!/progetti/_modello/

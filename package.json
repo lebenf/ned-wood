@@ -1,0 +1,16 @@
+{
+  "name": "ned-wood",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Video dimostrativi da un copione: scene registrate con Playwright, voce Piper, musica generata, montaggio ffmpeg",
+  "license": "GPL-3.0-or-later",
+  "author": "Lorenzo Benfenati",
+  "scripts": {
+    "voce": "./voce/genera.sh",
+    "monta": "node monta/monta.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.0"
+  }
+}
