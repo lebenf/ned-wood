@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later · Copyright 2026 Lorenzo Benfenati -->
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <style>
@@ -12,13 +12,13 @@
 </head>
 <body>
 <script>
-  // un cartello per ID di battuta; il motore li fotografa a 1920×1080 aprendo ?id=<ID>
-  const TITOLI = {
-    '00-titolo': '<h1>Titolo</h1><p>Sottotitolo</p>',
+  // one card per line ID; the engine opens ?id=<ID> and takes a 1920×1080 screenshot
+  const TITLES = {
+    '00-title': '<h1>Title</h1><p>Subtitle</p>',
   }
   const id = new URLSearchParams(location.search).get('id')
-  if (TITOLI[id]) document.body.innerHTML = TITOLI[id]
-  window.ID_TITOLI = Object.keys(TITOLI)
+  if (TITLES[id]) document.body.innerHTML = TITLES[id]
+  window.TITLE_IDS = Object.keys(TITLES)
 </script>
 </body>
 </html>

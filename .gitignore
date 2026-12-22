@@ -1,8 +1,8 @@
 node_modules/
-voce/.venv/
-voce/modello/
+voice/.venv/
+voice/models/
 __pycache__/
 
-# i progetti (registrazioni, dati, video) restano fuori dal repository, tranne il modello vuoto
-/progetti/*
-!/progetti/_modello/
+# projects (recordings, data, videos) stay out of the repository, except the empty template
+/projects/*
+!/projects/_template/

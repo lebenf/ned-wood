@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Video dimostrativi da un copione: scene registrate con Playwright, voce Piper, musica generata, montaggio ffmpeg",
+  "description": "Demo videos from a script: scenes recorded with Playwright, Piper voice-over, generated music, ffmpeg editing",
   "license": "GPL-3.0-or-later",
   "author": "Lorenzo Benfenati",
   "scripts": {
-    "voce": "./voce/genera.sh",
-    "monta": "node monta/monta.mjs"
+    "voice": "./voice/generate.sh",
+    "edit": "node edit/edit.mjs"
   },
   "devDependencies": {
     "playwright": "1.61.0"
